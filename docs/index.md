@@ -44,14 +44,14 @@ home: true
     <h2><a href="{{ '/photocleaner/' | relative_url }}">PhotoCleaner: Swipe & Sort</a></h2>
     <p>Give your photo library a little breathing room. PhotoCleaner: Swipe &amp; Sort helps you work through your collection with a simple swipe-based review process. Decide what to keep or remove and make an overwhelming cleanup easier to tackle in small sessions. You stay in control of which photos belong in your collection.</p>
 
-    <a class="testflight-link" href="https://testflight.apple.com/join/Be5snymk" target="_blank" rel="noopener noreferrer"><img src="{{ '/assets/testflight-badge.png' | relative_url }}" alt="Get the beta on TestFlight" width="180" height="60"></a>
+    <a class="store-link" aria-label="Download PhotoCleaner: Swipe & Sort on the App Store" href="https://apps.apple.com/us/app/photocleaner-swipe-sort/id6820610444" target="_blank" rel="noopener noreferrer"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" width="150" height="50"></a>
   </article>
   <article class="app-card">
     <span class="number">05 / TRAVEL DOCUMENTS</span>
     <h2><a href="{{ '/passportsnap/' | relative_url }}">PassportSnap</a></h2>
     <p>Make passport and visa photos at home. Take or choose a photo, check it against the published rules for your document, and export a digital photo for online forms or a 4×6 or 5×7 print sheet. Face detection and background clean-up run on your iPhone, with no account and no uploads.</p>
 
-    <a class="testflight-link" aria-label="Join the beta on TestFlight" href="https://testflight.apple.com/join/CV1DsVar" target="_blank" rel="noopener noreferrer"><img src="{{ '/assets/testflight-badge.png' | relative_url }}" alt="Join the beta on TestFlight" width="180" height="60"></a>
+    <a class="store-link" aria-label="Download PassportSnap on the App Store" href="https://apps.apple.com/us/app/passportsnap-id-photo-maker/id6829245319" target="_blank" rel="noopener noreferrer"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" width="150" height="50"></a>
   </article>
 </section>
 
