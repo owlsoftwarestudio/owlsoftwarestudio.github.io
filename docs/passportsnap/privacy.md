@@ -49,6 +49,7 @@ PassportSnap does not send your photos or personal data to any server we run. Ph
 
 - **App Store requests** handled by Apple's StoreKit, to show the price, make a purchase and restore or check your purchase.
 - **RevenueCat receipt validation,** communicating with api.revenuecat.com to check receipt tokens, restore purchases and validate full-feature unlock status, as described above.
+- **Photo-spec updates,** a plain download of the public file https://owlsoftware.studio/passportsnap/specs.json (the passport and visa photo requirements), so we can correct requirements without an app update. The request carries no photos, personal data, account or identifier, and the app keeps working offline with the specs saved on your iPhone.
 - **Links you tap,** such as the official government page for a document or this policy, which open outside the app in your browser.
 - **Email to support,** only if you choose to contact us. **Contact support** and **Request a country** open your email app with a draft to support@owlsoftware.studio; the Contact support draft includes the app version, device model and iOS version. Nothing is sent unless you send that email yourself, and we use what you send only to reply to you.
 

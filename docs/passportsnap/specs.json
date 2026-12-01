@@ -1,0 +1,398 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026.10.30-1",
+  "source": {
+    "name": "passport-photo-specs",
+    "repository": "https://github.com/BlondDev-Art/passport-photo-specs",
+    "version": "1.4.0",
+    "commit": "3d21b1d6e1656512c708faa53ffbea7bafefa263",
+    "lastUpdated": "2026-09-09",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2026 IDPhotoSnap"
+  },
+  "specs": [
+    {
+      "id": "us-passport",
+      "upstreamId": "us-passport",
+      "countryCode": "US",
+      "countryName": "United States",
+      "flag": "🇺🇸",
+      "documentType": "passport",
+      "name": "US Visa & Passport",
+      "widthMm": 51,
+      "heightMm": 51,
+      "dpi": 300,
+      "background": {
+        "label": "White",
+        "hex": "#ffffff",
+        "description": "White or off-white"
+      },
+      "requirements": [
+        "Size: 2×2 inches (51×51 mm)",
+        "Printed at 300 DPI minimum",
+        "Plain white or off-white background",
+        "Neutral facial expression, mouth closed",
+        "Both eyes open and clearly visible",
+        "No glasses (since 2016)",
+        "Head centered, facing camera directly",
+        "Face must cover 70 - 80% of the frame",
+        "Taken within the last 6 months"
+      ],
+      "geometry": {
+        "headHeightMinMm": 25.4,
+        "headHeightMaxMm": 34.9,
+        "eyeLineFromBottomMinMm": 28.6,
+        "eyeLineFromBottomMaxMm": 34.9,
+        "geometrySource": "travel.state.gov photo requirements: head 1 to 1 3/8 in (chin to top of hair), eyes 1 1/8 to 1 3/8 in from the bottom",
+        "needsReview": false
+      },
+      "shortName": "US Passport",
+      "documentLabel": "Passport",
+      "aliases": [
+        "usa",
+        "america",
+        "united states",
+        "us"
+      ],
+      "sourceName": "travel.state.gov",
+      "sourceUrl": "https://travel.state.gov/en/passports/apply/help/photos.html",
+      "uploadUrl": "https://travel.state.gov/en/passports/renew-replace/online/upload-digital-photo.html",
+      "uploadName": "Online renewal",
+      "checked": "2026-10",
+      "backgroundEdit": "discouraged",
+      "allowsBackgroundCleanup": false,
+      "appSupport": "full",
+      "glasses": "forbidden",
+      "allowedBackgrounds": [
+        {
+          "name": "White",
+          "hex": "#ffffff"
+        },
+        {
+          "name": "Off-white",
+          "hex": "#f4f1ea"
+        }
+      ],
+      "backgroundRule": "US photos accept white or off-white.",
+      "digitalPx": [
+        1200,
+        1200
+      ],
+      "widthIn": 2.0,
+      "heightIn": 2.0
+    },
+    {
+      "id": "us-visa",
+      "upstreamId": "us-visa",
+      "countryCode": "US",
+      "countryName": "United States",
+      "flag": "🇺🇸",
+      "documentType": "visa",
+      "name": "Nonimmigrant Visa (DS-160)",
+      "widthMm": 51,
+      "heightMm": 51,
+      "dpi": 300,
+      "background": {
+        "label": "White",
+        "hex": "#ffffff",
+        "description": "White or off-white"
+      },
+      "requirements": [
+        "Size: 2×2 inches (51×51 mm)",
+        "Plain white or off-white background",
+        "Neutral expression, mouth closed",
+        "Both eyes open and clearly visible",
+        "No glasses",
+        "Taken within the last 6 months"
+      ],
+      "geometry": {
+        "headHeightMinMm": 25.4,
+        "headHeightMaxMm": 34.9,
+        "eyeLineFromBottomMinMm": 28.6,
+        "eyeLineFromBottomMaxMm": 34.9,
+        "geometrySource": "travel.state.gov photo requirements: head 1 to 1 3/8 in (chin to top of hair), eyes 1 1/8 to 1 3/8 in from the bottom",
+        "needsReview": false
+      },
+      "shortName": "US Visa",
+      "documentLabel": "Visa",
+      "aliases": [
+        "usa",
+        "america",
+        "united states",
+        "us",
+        "ds-160"
+      ],
+      "sourceName": "travel.state.gov",
+      "sourceUrl": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/photos.html",
+      "uploadUrl": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/photos/digital-image-requirements.html",
+      "uploadName": "DS-160 application",
+      "checked": "2026-10",
+      "backgroundEdit": "discouraged",
+      "allowsBackgroundCleanup": false,
+      "appSupport": "full",
+      "glasses": "forbidden",
+      "allowedBackgrounds": [
+        {
+          "name": "White",
+          "hex": "#ffffff"
+        },
+        {
+          "name": "Off-white",
+          "hex": "#f4f1ea"
+        }
+      ],
+      "backgroundRule": "US photos accept white or off-white.",
+      "digitalPx": [
+        600,
+        600
+      ],
+      "maxKB": 240,
+      "widthIn": 2.0,
+      "heightIn": 2.0
+    },
+    {
+      "id": "uk-passport",
+      "upstreamId": "uk-passport",
+      "countryCode": "GB",
+      "countryName": "United Kingdom",
+      "flag": "🇬🇧",
+      "documentType": "passport",
+      "name": "UK ETA & Visa & Passport",
+      "widthMm": 35,
+      "heightMm": 45,
+      "dpi": 300,
+      "background": {
+        "label": "Cream",
+        "hex": "#f0ede8",
+        "description": "Plain cream or light grey"
+      },
+      "requirements": [
+        "Size: 35×45 mm",
+        "Plain cream or light grey background",
+        "Neutral expression, mouth closed",
+        "Eyes open and clearly visible",
+        "No glasses",
+        "Face must take up 70 - 80% of the frame",
+        "Taken within the last month",
+        "No head covering (unless for religious reasons)"
+      ],
+      "geometry": {
+        "headHeightMinMm": 29.0,
+        "headHeightMaxMm": 34.0,
+        "eyeLineFromBottomMinMm": 22.0,
+        "eyeLineFromBottomMaxMm": 28.0,
+        "geometrySource": "gov.uk/photos-for-passports: head 29 to 34 mm chin to crown. Eye line derived (not stated by HMPO)",
+        "needsReview": true
+      },
+      "shortName": "UK Passport",
+      "documentLabel": "Passport",
+      "aliases": [
+        "uk",
+        "britain",
+        "great britain",
+        "gb",
+        "england",
+        "united kingdom"
+      ],
+      "sourceName": "gov.uk",
+      "sourceUrl": "https://www.gov.uk/photos-for-passports",
+      "checked": "2026-10",
+      "backgroundEdit": "discouraged",
+      "allowsBackgroundCleanup": true,
+      "appSupport": "full",
+      "glasses": "forbidden",
+      "allowedBackgrounds": [
+        {
+          "name": "Cream",
+          "hex": "#f0ede8"
+        },
+        {
+          "name": "Light grey",
+          "hex": "#e6e6e6"
+        }
+      ],
+      "backgroundRule": "UK printed photos need a plain cream or light grey background."
+    },
+    {
+      "id": "schengen-visa",
+      "upstreamId": "schengen-visa",
+      "countryCode": "EU",
+      "countryName": "Schengen / EU",
+      "flag": "🇪🇺",
+      "documentType": "visa",
+      "name": "Schengen Visa",
+      "widthMm": 35,
+      "heightMm": 45,
+      "dpi": 300,
+      "background": {
+        "label": "White",
+        "hex": "#ffffff",
+        "description": "Plain white or light grey"
+      },
+      "requirements": [
+        "Size: 35×45 mm (3.5×4.5 cm)",
+        "Plain white or very light grey background",
+        "Neutral expression, mouth closed",
+        "Eyes open and clearly visible, looking at camera",
+        "No glasses (since 2015)",
+        "Head straight and centered",
+        "Face must cover 70-80% of the frame",
+        "Taken within the last 6 months",
+        "ICAO 9303 biometric compliant",
+        "Ears visible (or at least both edges of the face)",
+        "No shadows on face or background"
+      ],
+      "geometry": {
+        "headHeightMinMm": 32.0,
+        "headHeightMaxMm": 36.0,
+        "eyeLineFromBottomMinMm": 22.0,
+        "eyeLineFromBottomMaxMm": 28.0,
+        "geometrySource": "ICAO 9303 / Schengen Annex 11: head 32 to 36 mm chin to crown. Eye line derived",
+        "needsReview": true
+      },
+      "shortName": "Schengen Visa",
+      "documentLabel": "Visa",
+      "aliases": [
+        "schengen",
+        "eu",
+        "europe",
+        "france",
+        "germany",
+        "italy",
+        "spain"
+      ],
+      "sourceName": "EU Visa Code",
+      "sourceUrl": "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en",
+      "checked": "2026-10",
+      "backgroundEdit": "discouraged",
+      "allowsBackgroundCleanup": true,
+      "appSupport": "full",
+      "glasses": "forbidden",
+      "allowedBackgrounds": [
+        {
+          "name": "White",
+          "hex": "#ffffff"
+        }
+      ],
+      "backgroundRule": "Schengen photos need a plain white background."
+    },
+    {
+      "id": "canada-passport",
+      "upstreamId": "canada-passport",
+      "countryCode": "CA",
+      "countryName": "Canada",
+      "flag": "🇨🇦",
+      "documentType": "passport",
+      "name": "Canadian Citizen Passport & PR Card",
+      "widthMm": 50,
+      "heightMm": 70,
+      "dpi": 300,
+      "background": {
+        "label": "White",
+        "hex": "#ffffff",
+        "description": "White"
+      },
+      "requirements": [
+        "Size: 50×70 mm",
+        "Plain white background",
+        "Neutral expression, mouth closed",
+        "Both eyes open and clearly visible",
+        "No glasses",
+        "Head centered and straight",
+        "Face height between 31 - 36 mm from chin to crown",
+        "Taken within the last 6 months"
+      ],
+      "geometry": {
+        "headHeightMinMm": 31.0,
+        "headHeightMaxMm": 36.0,
+        "eyeLineFromBottomMinMm": 36.0,
+        "eyeLineFromBottomMaxMm": 46.0,
+        "geometrySource": "Upstream requirement text and IRCC: face 31 to 36 mm chin to crown. Eye line derived",
+        "needsReview": true
+      },
+      "shortName": "Canada Passport",
+      "documentLabel": "Passport",
+      "aliases": [
+        "canada",
+        "ca",
+        "can"
+      ],
+      "sourceName": "canada.ca",
+      "sourceUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/photos.html",
+      "checked": "2026-10",
+      "backgroundEdit": "forbidden",
+      "allowsBackgroundCleanup": false,
+      "appSupport": "guidanceOnly",
+      "glasses": "forbidden",
+      "allowedBackgrounds": [
+        {
+          "name": "White",
+          "hex": "#ffffff"
+        }
+      ],
+      "backgroundRule": "Canada needs a plain white or light background, unedited.",
+      "notice": "Canada needs a photo from a commercial photographer. You can use PassportSnap to practice, but not to submit."
+    },
+    {
+      "id": "india-passport",
+      "upstreamId": "india-passport",
+      "countryCode": "IN",
+      "countryName": "India",
+      "flag": "🇮🇳",
+      "documentType": "passport",
+      "name": "Indian Passport",
+      "widthMm": 35,
+      "heightMm": 45,
+      "dpi": 300,
+      "background": {
+        "label": "White",
+        "hex": "#ffffff",
+        "description": "Plain white"
+      },
+      "requirements": [
+        "Size: 35×45 mm",
+        "Plain white background",
+        "Neutral expression, mouth closed",
+        "Both eyes open and clearly visible",
+        "No glasses",
+        "Head centered, facing camera directly",
+        "Face should cover 80 - 85% of frame (tightened from 70-80% under ICAO enforcement since September 2025)",
+        "Taken within the last 6 months",
+        "No shadows on face or background"
+      ],
+      "geometry": {
+        "headHeightMinMm": 32.0,
+        "headHeightMaxMm": 36.0,
+        "eyeLineFromBottomMinMm": 22.0,
+        "eyeLineFromBottomMaxMm": 28.0,
+        "geometrySource": "ICAO 9303 head 32 to 36 mm. Upstream says face covers 80 to 85% of frame; confirm on passportindia.gov.in. Eye line derived",
+        "needsReview": true
+      },
+      "shortName": "India Passport",
+      "documentLabel": "Passport",
+      "aliases": [
+        "india",
+        "in",
+        "bharat"
+      ],
+      "sourceName": "passportindia.gov.in",
+      "sourceUrl": "https://passportindia.gov.in/AppOnlineProject/pdf/ApplicationformInstructionBooklet-V3.0.pdf",
+      "checked": "2026-10",
+      "backgroundEdit": "discouraged",
+      "allowsBackgroundCleanup": true,
+      "appSupport": "full",
+      "glasses": "forbidden",
+      "allowedBackgrounds": [
+        {
+          "name": "White",
+          "hex": "#ffffff"
+        }
+      ],
+      "backgroundRule": "India photos need a plain white background.",
+      "digitalPx": [
+        630,
+        810
+      ]
+    }
+  ]
+}
