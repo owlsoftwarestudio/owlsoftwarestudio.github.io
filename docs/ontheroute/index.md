@@ -4,7 +4,7 @@ title: "OnTheRouteWeather"
 product: true
 ---
 <section class="product-hero route">
-  <div class="product-art" aria-hidden="true"><span>OWL<br>SOFTWARE<br>STUDIO</span><div class="art-orbit"></div></div>
+  <div class="product-art"><img src="{{ '/assets/app-icons/ontheroute.png' | relative_url }}" alt="OnTheRouteWeather app icon" width="512" height="512"></div>
   <div class="product-intro"><p class="eyebrow">OnTheRouteWeather</p><h1>Know the weather along the way.</h1><p>Plan beyond your destination with forecasts along your journey.</p><a class="product-badge" href="https://testflight.apple.com/join/ecPnyNSB" target="_blank" rel="noopener noreferrer"><img src="{{ '/assets/testflight-badge.png' | relative_url }}" alt="Get the beta on TestFlight" width="180" height="60"></a></div>
 </section>
 <section class="product-features" aria-label="App features">

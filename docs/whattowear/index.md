@@ -4,7 +4,7 @@ title: "WhatToWear?"
 product: true
 ---
 <section class="product-hero wear">
-  <div class="product-art" aria-hidden="true"><span>OWL<br>SOFTWARE<br>STUDIO</span><div class="art-orbit"></div></div>
+  <div class="product-art"><img src="{{ '/assets/app-icons/whattowear.png' | relative_url }}" alt="WhatToWear? app icon" width="512" height="512"></div>
   <div class="product-intro"><p class="eyebrow">WhatToWear?</p><h1>Step outside, prepared.</h1><p>Weather becomes practical guidance for layers, shoes, and everyday essentials.</p><a class="product-badge" href="https://apps.apple.com/us/app/whattowear/id6761981001" target="_blank" rel="noopener noreferrer"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" width="180" height="60"></a></div>
 </section>
 <section class="product-features" aria-label="App features">

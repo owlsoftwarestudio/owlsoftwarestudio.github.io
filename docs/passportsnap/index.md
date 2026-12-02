@@ -4,7 +4,7 @@ title: "PassportSnap"
 product: true
 ---
 <section class="product-hero">
-  <div class="product-art" aria-hidden="true"><span>OWL<br>SOFTWARE<br>STUDIO</span><div class="art-orbit"></div></div>
+  <div class="product-art"><img src="{{ '/assets/app-icons/passportsnap.png' | relative_url }}" alt="PassportSnap app icon" width="512" height="512"></div>
   <div class="product-intro"><p class="eyebrow">PassportSnap</p><h1>Passport photos, made at home.</h1><p>Take or choose a photo, check it against the rules for your document, and export a digital photo or a 4×6 or 5×7 print sheet. Everything happens on your iPhone.</p><a class="product-badge" href="https://apps.apple.com/us/app/passportsnap-id-photo-maker/id6829245319" target="_blank" rel="noopener noreferrer"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" width="180" height="60"></a></div>
 </section>
 <section class="product-features" aria-label="App features">

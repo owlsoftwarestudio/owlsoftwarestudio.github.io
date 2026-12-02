@@ -4,7 +4,7 @@ title: "PriceTrack - Grocery"
 product: true
 ---
 <section class="product-hero price">
-  <div class="product-art" aria-hidden="true"><span>OWL<br>SOFTWARE<br>STUDIO</span><div class="art-orbit"></div></div>
+  <div class="product-art"><img src="{{ '/assets/app-icons/pricetrack.png' | relative_url }}" alt="PriceTrack app icon" width="512" height="512"></div>
   <div class="product-intro"><p class="eyebrow">PriceTrack - Grocery</p><h1>Smarter shopping starts here.</h1><p>Track grocery spending, scan receipts, and compare the prices of the items you buy.</p><a class="product-badge" href="https://testflight.apple.com/join/yBjZxhMp" target="_blank" rel="noopener noreferrer"><img src="{{ '/assets/testflight-badge.png' | relative_url }}" alt="Get the beta on TestFlight" width="180" height="60"></a></div>
 </section>
 <section class="product-features" aria-label="App features">
