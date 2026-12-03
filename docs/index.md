@@ -53,6 +53,12 @@ home: true
 
     <a class="testflight-link" href="https://testflight.apple.com/join/ecPnyNSB" target="_blank" rel="noopener noreferrer"><img src="{{ '/assets/testflight-badge.png' | relative_url }}" alt="Get the beta on TestFlight" width="180" height="60"></a>
   </article>
+  <article class="app-card prism">
+    <span class="number">06 / ON-DEVICE AI</span>
+    <div class="app-heading"><img class="app-icon" src="{{ '/assets/app-icons/prismai.png' | relative_url }}" alt="Prismai app icon" width="64" height="64"><h2><a href="{{ '/prismai/' | relative_url }}">Prismai</a></h2></div>
+    <p>Chat with AI models on your iPhone. Download models, attach files or photos, search the web, and keep chats on the device. No account required.</p>
+    <p class="app-status">Submitted to Apple. Waiting for review. There is no public App Store listing yet.</p>
+  </article>
 </section>
 
 
@@ -62,7 +68,7 @@ home: true
     <h2 id="about-title">Small details.<br>Everyday possibilities.</h2>
   </div>
   <div class="about-copy">
-    <p>Owl Software Studio builds practical apps for everyday decisions—from choosing what to wear and tracking grocery prices to checking weather along a route and managing a photo library.</p>
+    <p>Owl Software Studio builds practical apps for everyday decisions—from choosing what to wear and tracking grocery prices to checking weather along a route, managing a photo library, and chatting with on-device AI.</p>
     <p>Our focus is simple: turn useful information into clear next steps. Each app tackles a specific part of daily life, with documentation, support, and privacy information close at hand.</p>
     <a href="mailto:support@owlsoftware.studio">Have a question or an idea? Get in touch <span aria-hidden="true">↗</span></a>
   </div>
