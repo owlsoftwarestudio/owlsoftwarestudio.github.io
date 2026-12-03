@@ -12,4 +12,4 @@ product: true
 <article><span class="eyebrow">02</span><h2>Files, photos, and search</h2><p>Attach files or photos, dictate messages, and search the web when you need sources.</p></article>
 <article><span class="eyebrow">03</span><h2>Optional extras</h2><p>Use Apple’s on-device model where available, run Shortcuts, or turn on a local API for other apps on the same iPhone.</p></article>
 </section>
-<nav class="product-resources" aria-label="App resources"><a href="./privacy">Privacy Policy ↗</a><a href="./terms">Terms of Use ↗</a><a href="mailto:support@owlsoftware.studio">Contact us ↗</a></nav>
+<nav class="product-resources" aria-label="App resources"><a href="./privacy">Privacy Policy ↗</a><a href="./terms">Terms of Use ↗</a></nav>
