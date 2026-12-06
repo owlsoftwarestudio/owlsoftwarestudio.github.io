@@ -9,10 +9,77 @@
     } catch (_) { document.documentElement.dataset.theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'; }
   </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% assign page_description = page.description | default: site.description %}
+  {% assign canonical = site.url | append: page.url | replace: "index.html", "" %}
+  {% assign og_image = site.url | append: "/assets/logo.png" %}
+  {% if page.og_image %}{% assign og_image = site.url | append: page.og_image %}{% endif %}
   <title>{{ page.title | default: site.title | escape }} · Owl Software Studio</title>
-  <meta name="description" content="{{ site.description | escape }}">
+  <meta name="description" content="{{ page_description | escape }}">
+  <link rel="canonical" href="{{ canonical }}">
+  <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
+  <meta property="og:description" content="{{ page_description | escape }}">
+  <meta property="og:url" content="{{ canonical }}">
+  <meta property="og:type" content="{% if page.product %}website{% else %}website{% endif %}">
+  <meta property="og:image" content="{{ og_image }}">
+  <meta property="og:site_name" content="Owl Software Studio">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ page.title | default: site.title | escape }}">
+  <meta name="twitter:description" content="{{ page_description | escape }}">
+  <meta name="twitter:image" content="{{ og_image }}">
+  {% if page.itunes_id %}<meta name="apple-itunes-app" content="app-id={{ page.itunes_id }}">{% endif %}
   <link rel="icon" href="{{ '/assets/logo.png' | relative_url }}" type="image/png">
   <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+  {% if page.home %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Owl Software Studio",
+    "url": "{{ site.url }}/",
+    "logo": "{{ site.url }}/assets/logo.png",
+    "email": "support@owlsoftware.studio"
+  }
+  </script>
+  {% endif %}
+  {% if page.product and page.itunes_id %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": {{ page.title | jsonify }},
+    "operatingSystem": "iOS",
+    "applicationCategory": {{ page.application_category | default: "UtilitiesApplication" | jsonify }},
+    "url": "{{ canonical }}",
+    "image": "{{ og_image }}",
+    "description": {{ page_description | jsonify }},
+    "downloadUrl": {{ page.download_url | jsonify }},
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+  {% elsif page.product and page.download_url %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": {{ page.title | jsonify }},
+    "operatingSystem": "iOS",
+    "applicationCategory": {{ page.application_category | default: "UtilitiesApplication" | jsonify }},
+    "url": "{{ canonical }}",
+    "image": "{{ og_image }}",
+    "description": {{ page_description | jsonify }},
+    "downloadUrl": {{ page.download_url | jsonify }},
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+  {% endif %}
 </head>
 {% assign standalone_document = false %}
 {% if page.path contains 'privacy.md' or page.path contains 'support.md' or page.path contains 'terms.md' %}{% assign standalone_document = true %}{% endif %}
@@ -39,12 +106,13 @@
   <div id="page-store" hidden>
     {% for document in site.pages %}
       {% if document.path contains '.md' and document.layout != 'redirect' %}
-      <template data-url="{{ document.url | relative_url }}" data-title="{{ document.title | default: site.title | escape }}" data-home="{{ document.home | default: false }}" data-product="{{ document.product | default: false }}">
+      <template data-url="{{ document.url | relative_url }}" data-title="{{ document.title | default: site.title | escape }}" data-home="{{ document.home | default: false }}" data-product="{{ document.product | default: false }}" data-description="{{ document.description | default: site.description | escape }}">
         {{ document.content | markdownify }}
       </template>
       {% endif %}
     {% endfor %}
   </div>
   <script src="{{ '/assets/site.js' | relative_url }}" defer></script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "{{ site.analytics.cloudflare_token }}"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

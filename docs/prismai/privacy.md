@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Privacy Policy for Prismai"
+description: "Privacy policy for Prismai by Owl Software Studio."
 ---
 
 # Privacy Policy for Prismai

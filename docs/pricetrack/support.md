@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "PriceTrack Support"
+description: "Support for PriceTrack - Grocery by Owl Software Studio."
 ---
 
 # PriceTrack Support

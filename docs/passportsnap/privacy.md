@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Privacy Policy for PassportSnap"
+description: "Privacy policy for PassportSnap by Owl Software Studio."
 ---
 
 # Privacy Policy for PassportSnap

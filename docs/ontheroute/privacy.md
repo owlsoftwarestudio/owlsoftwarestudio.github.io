@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Privacy Policy"
+description: "Privacy policy for OnTheRouteWeather by Owl Software Studio."
 ---
 
 # Privacy Policy

@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Support"
+description: "Support for PhotoCleaner: Swipe & Sort by Owl Software Studio."
 ---
 
 # PhotoCleaner: Swipe & Sort Support

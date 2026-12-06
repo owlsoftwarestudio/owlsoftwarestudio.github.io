@@ -2,6 +2,10 @@
 layout: default
 title: "PriceTrack - Grocery"
 product: true
+description: "PriceTrack helps you track grocery purchases, compare prices, and spot spending patterns."
+application_category: FinanceApplication
+download_url: https://testflight.apple.com/join/yBjZxhMp
+og_image: /assets/app-icons/pricetrack.png
 ---
 <section class="product-hero price">
   <div class="product-art"><img src="{{ '/assets/app-icons/pricetrack.png' | relative_url }}" alt="PriceTrack app icon" width="512" height="512"></div>

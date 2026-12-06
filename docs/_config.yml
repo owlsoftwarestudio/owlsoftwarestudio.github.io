@@ -1,6 +1,14 @@
 title: Owl Software Studio
-description: App documentation, support, and privacy information.
+description: Practical iOS apps from Owl Software Studio for everyday decisions.
+url: https://owlsoftware.studio
 markdown: kramdown
+permalink: pretty
+analytics:
+  cloudflare_token: "4836bf98f85d4933a1b3040f1ad30737"
+# Set store_campaign.pt to the App Store Connect provider token to append ?pt=&ct=&mt=8 on store links.
+store_campaign:
+  pt: ""
+  mt: "8"
 defaults:
   - scope:
       path: ""

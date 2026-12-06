@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Support"
+description: "Support for WhatToWear? by Owl Software Studio."
 ---
 
 # Support — WhatToWear?

@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Terms of Use for PassportSnap"
+description: "Terms of use for PassportSnap by Owl Software Studio."
 ---
 
 # Terms of Use for PassportSnap

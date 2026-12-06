@@ -35,12 +35,27 @@
   const home = [...pages.values()].find(page => page.dataset.home === 'true');
   if (!home) return;
   const homeUrl = home.dataset.url;
-  const currentUrl = () => location.hash.startsWith('#/') ? location.hash.slice(1) : location.pathname;
+  const pathFromLocation = () => {
+    if (location.hash.startsWith('#/')) return location.hash.slice(1);
+    return location.pathname;
+  };
   let lastRoute = null;
 
+  function setCanonical(path) {
+    let link = document.querySelector('link[rel="canonical"]');
+    if (!link) {
+      link = document.createElement('link');
+      link.rel = 'canonical';
+      document.head.append(link);
+    }
+    link.href = new URL(path, location.origin).href;
+  }
+
   function render(focus = true) {
-    const route = normalize(currentUrl()).replace(/\/privacy-policy$/, '/privacy');
-    if (location.hash.endsWith('/privacy-policy')) history.replaceState(null, '', `${homeUrl}#${route}`);
+    let route = normalize(pathFromLocation()).replace(/\/privacy-policy$/, '/privacy');
+    if (location.hash.startsWith('#/')) {
+      history.replaceState(null, '', route === '/' ? homeUrl : `${route}/`);
+    }
     if (route === lastRoute) return;
     lastRoute = route;
     const page = pages.get(route);
@@ -58,6 +73,8 @@
     if (page) {
       main.append(page.content.cloneNode(true));
       document.title = `${page.dataset.title} · Owl Software Studio`;
+      const desc = document.querySelector('meta[name="description"]');
+      if (desc && page.dataset.description) desc.setAttribute('content', page.dataset.description);
     } else {
       const heading = document.createElement('h1');
       heading.textContent = 'Page not found';
@@ -66,7 +83,8 @@
       main.append(heading, message);
       document.title = 'Page not found · Owl Software Studio';
     }
-    // Resolve relative Markdown links against the document, not the SPA shell.
+    const path = page ? page.dataset.url : homeUrl;
+    setCanonical(path);
     const base = new URL(page ? page.dataset.url : homeUrl, location.origin);
     main.querySelectorAll('a[href]').forEach(link => {
       link.href = new URL(link.getAttribute('href'), base).href;
@@ -82,11 +100,14 @@
     const link = event.target.closest('a[href]');
     if (!link || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || link.download || (link.target && link.target !== '_self')) return;
     const url = new URL(link.href);
-    if (url.origin !== location.origin || !pages.has(normalize(url.pathname)) || url.search || url.hash) return;
+    if (url.origin !== location.origin || !pages.has(normalize(url.pathname)) || url.search) return;
+    if (url.hash && url.hash !== '#about-title') return;
+    if (url.hash === '#about-title') return;
     event.preventDefault();
     const route = normalize(url.pathname);
-    if (route === normalize(currentUrl())) return;
-    history.pushState(null, '', `${homeUrl}#${url.pathname}`);
+    if (route === normalize(pathFromLocation()) && !location.hash.startsWith('#/')) return;
+    const next = url.pathname.endsWith('/') || url.pathname === homeUrl ? url.pathname : `${url.pathname}/`;
+    history.pushState(null, '', next);
     render();
   });
   window.addEventListener('popstate', () => render());

@@ -1,0 +1,56 @@
+# Owl Software Studio
+
+Owl Software Studio makes practical iOS apps for everyday decisions. Site: https://owlsoftware.studio
+Support: support@owlsoftware.studio
+
+## Live on the App Store
+
+### WhatToWear?
+Weather becomes outfit guidance for layers, shoes, and everyday essentials.
+- App Store: https://apps.apple.com/us/app/whattowear/id6761981001 (Apple ID 6761981001)
+- Page: https://owlsoftware.studio/whattowear/
+- Support: https://owlsoftware.studio/whattowear/support
+- Privacy: https://owlsoftware.studio/whattowear/privacy
+- Features: feels-like temperature, rain, wind, UV; comfort and style preferences; saved cities and upcoming days.
+
+### PhotoCleaner: Swipe & Sort
+Review a photo library one swipe at a time and decide what to keep.
+- App Store: https://apps.apple.com/us/app/photocleaner-swipe-sort/id6820610444 (Apple ID 6820610444)
+- Page: https://owlsoftware.studio/photocleaner/
+- Support: https://owlsoftware.studio/photocleaner/support
+- Privacy: https://owlsoftware.studio/photocleaner/privacy
+- Features: one photo at a time, keep or remove, you stay in control of the library.
+
+### PassportSnap
+Make passport and visa photos at home. Checks against official rules and formats for submit or print.
+- App Store: https://apps.apple.com/us/app/passportsnap-id-photo-maker/id6829245319 (Apple ID 6829245319)
+- Page: https://owlsoftware.studio/passportsnap/
+- Privacy: https://owlsoftware.studio/passportsnap/privacy
+- Terms: https://owlsoftware.studio/passportsnap/terms
+- Features: US, UK, Schengen, India and other sizes; on-device face detection and background clean-up; digital pixel sizes or 4×6 / 5×7 print sheets.
+
+### Prismai AI
+On-device AI chat on iPhone. Chat models are free, with no account and no subscription for chat.
+- App Store: https://apps.apple.com/us/app/prismai-ai/id6822997106 (Apple ID 6822997106)
+- Page: https://owlsoftware.studio/prismai/
+- Privacy: https://owlsoftware.studio/prismai/privacy
+- Terms: https://owlsoftware.studio/prismai/terms
+- Features: local models and optional Apple Intelligence; PDF/photo text, on-device dictation, optional DuckDuckGo search; Shortcuts, Watch, widgets; one-time Prismai Pro for hands-free voice and a local API.
+
+## TestFlight
+
+### PriceTrack - Grocery
+Track grocery purchases, compare prices, and spot spending patterns.
+- TestFlight: https://testflight.apple.com/join/yBjZxhMp
+- Page: https://owlsoftware.studio/pricetrack/
+- Support: https://owlsoftware.studio/pricetrack/support
+- Privacy: https://owlsoftware.studio/pricetrack/privacy
+- Features: receipt scan or manual entry, store and time comparisons, optional household sync.
+
+### OnTheRouteWeather
+Forecasts along your route, not only at the destination.
+- TestFlight: https://testflight.apple.com/join/ecPnyNSB
+- Page: https://owlsoftware.studio/ontheroute/
+- Support: https://owlsoftware.studio/ontheroute/support
+- Privacy: https://owlsoftware.studio/ontheroute/privacy
+- Features: conditions along commutes and trips, saved routes, U.S. weather alerts; no account, subscription, or ads.

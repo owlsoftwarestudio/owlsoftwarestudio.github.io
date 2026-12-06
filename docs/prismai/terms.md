@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Terms of Use for Prismai"
+description: "Terms of use for Prismai by Owl Software Studio."
 ---
 
 # Terms of Use for Prismai

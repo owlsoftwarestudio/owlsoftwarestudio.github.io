@@ -2,6 +2,10 @@
 layout: default
 title: "OnTheRouteWeather"
 product: true
+description: "OnTheRouteWeather checks forecasts along your route so you arrive prepared."
+application_category: WeatherApplication
+download_url: https://testflight.apple.com/join/ecPnyNSB
+og_image: /assets/app-icons/ontheroute.png
 ---
 <section class="product-hero route">
   <div class="product-art"><img src="{{ '/assets/app-icons/ontheroute.png' | relative_url }}" alt="OnTheRouteWeather app icon" width="512" height="512"></div>

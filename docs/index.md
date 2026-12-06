@@ -2,14 +2,15 @@
 layout: default
 title: "Our Apps"
 home: true
+description: "Practical iOS apps from Owl Software Studio for dressing, photos, travel documents, on-device AI, groceries, and the road."
 ---
 
 <section class="hero">
   <div>
-    <p class="eyebrow">Owl Software Studio / App documentation</p>
+    <p class="eyebrow">Owl Software Studio</p>
     <h1>A little wiser.<br><em>Every day.</em></h1>
   </div>
-  <p>Meet our apps and find the documentation, support, and privacy information you need.</p>
+  <p>Practical iOS apps for everyday decisions. Documentation, support, and privacy details stay close at hand.</p>
 </section>
 
 <section class="app-grid" aria-label="Our apps">
@@ -23,7 +24,7 @@ home: true
       <li><strong>Plan ahead.</strong> Explore upcoming days and save cities for your commute or next trip.</li>
     </ul>
 
-    <a class="store-link" aria-label="Download WhatToWear? on the App Store" href="https://apps.apple.com/us/app/whattowear/id6761981001" target="_blank" rel="noopener noreferrer"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" width="150" height="50"></a>
+    <a class="store-link" data-store="appstore" data-app="whattowear" data-campaign="oss_home_whattowear" aria-label="Download WhatToWear? on the App Store" href="{% include store-url.html url='https://apps.apple.com/us/app/whattowear/id6761981001' campaign='oss_home_whattowear' %}" target="_blank" rel="noopener noreferrer"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" width="150" height="50"></a>
   </article>
   <article class="app-card photo">
     <span class="number">02 / PHOTO LIBRARY</span>
@@ -35,7 +36,7 @@ home: true
       <li><strong>Stay in control.</strong> You choose what belongs in your photo library.</li>
     </ul>
 
-    <a class="store-link" aria-label="Download PhotoCleaner: Swipe & Sort on the App Store" href="https://apps.apple.com/us/app/photocleaner-swipe-sort/id6820610444" target="_blank" rel="noopener noreferrer"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" width="150" height="50"></a>
+    <a class="store-link" data-store="appstore" data-app="photocleaner" data-campaign="oss_home_photocleaner" aria-label="Download PhotoCleaner: Swipe & Sort on the App Store" href="{% include store-url.html url='https://apps.apple.com/us/app/photocleaner-swipe-sort/id6820610444' campaign='oss_home_photocleaner' %}" target="_blank" rel="noopener noreferrer"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" width="150" height="50"></a>
   </article>
   <article class="app-card">
     <span class="number">03 / TRAVEL DOCUMENTS</span>
@@ -47,7 +48,7 @@ home: true
       <li><strong>Ready to submit or print.</strong> Export exact digital pixel sizes or a 4×6 or 5×7 print sheet.</li>
     </ul>
 
-    <a class="store-link" aria-label="Download PassportSnap on the App Store" href="https://apps.apple.com/us/app/passportsnap-id-photo-maker/id6829245319" target="_blank" rel="noopener noreferrer"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" width="150" height="50"></a>
+    <a class="store-link" data-store="appstore" data-app="passportsnap" data-campaign="oss_home_passportsnap" aria-label="Download PassportSnap on the App Store" href="{% include store-url.html url='https://apps.apple.com/us/app/passportsnap-id-photo-maker/id6829245319' campaign='oss_home_passportsnap' %}" target="_blank" rel="noopener noreferrer"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" width="150" height="50"></a>
   </article>
   <article class="app-card prism">
     <span class="number">04 / ON-DEVICE AI</span>
@@ -59,7 +60,7 @@ home: true
       <li><strong>Extras and Pro tools.</strong> Use Shortcuts, Watch, and widgets, or unlock hands-free voice and a local API once.</li>
     </ul>
 
-    <a class="store-link" aria-label="Download Prismai AI on the App Store" href="https://apps.apple.com/us/app/prismai-ai/id6822997106" target="_blank" rel="noopener noreferrer"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" width="150" height="50"></a>
+    <a class="store-link" data-store="appstore" data-app="prismai" data-campaign="oss_home_prismai" aria-label="Download Prismai AI on the App Store" href="{% include store-url.html url='https://apps.apple.com/us/app/prismai-ai/id6822997106' campaign='oss_home_prismai' %}" target="_blank" rel="noopener noreferrer"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" width="150" height="50"></a>
   </article>
   <article class="app-card price">
     <span class="number">05 / GROCERIES</span>
@@ -71,7 +72,7 @@ home: true
       <li><strong>Sync your household.</strong> Optional household sync keeps shared grocery purchases together.</li>
     </ul>
 
-    <a class="testflight-link" href="https://testflight.apple.com/join/yBjZxhMp" target="_blank" rel="noopener noreferrer"><img src="{{ '/assets/testflight-badge.png' | relative_url }}" alt="Get the beta on TestFlight" width="180" height="60"></a>
+    <a class="testflight-link" data-store="testflight" data-app="pricetrack" data-campaign="oss_home_pricetrack" href="https://testflight.apple.com/join/yBjZxhMp" target="_blank" rel="noopener noreferrer"><img src="{{ '/assets/testflight-badge.png' | relative_url }}" alt="Get the beta on TestFlight" width="180" height="60"></a>
   </article>
   <article class="app-card route">
     <span class="number">06 / ON THE ROAD</span>
@@ -83,7 +84,7 @@ home: true
       <li><strong>Free and private.</strong> Use the app with no account, no subscription, and no ads.</li>
     </ul>
 
-    <a class="testflight-link" href="https://testflight.apple.com/join/ecPnyNSB" target="_blank" rel="noopener noreferrer"><img src="{{ '/assets/testflight-badge.png' | relative_url }}" alt="Get the beta on TestFlight" width="180" height="60"></a>
+    <a class="testflight-link" data-store="testflight" data-app="ontheroute" data-campaign="oss_home_ontheroute" href="https://testflight.apple.com/join/ecPnyNSB" target="_blank" rel="noopener noreferrer"><img src="{{ '/assets/testflight-badge.png' | relative_url }}" alt="Get the beta on TestFlight" width="180" height="60"></a>
   </article>
 </section>
 

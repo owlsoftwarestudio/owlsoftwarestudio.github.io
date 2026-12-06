@@ -1,0 +1,11 @@
+---
+layout: null
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{% for p in site.pages %}{% unless p.layout == "redirect" or p.name == "404.html" or p.path contains "assets/" %}{% if p.path contains ".md" or p.name == "index.md" %}
+  <url>
+    <loc>{{ site.url }}{{ p.url | replace: "index.html", "" }}</loc>
+  </url>
+{% endif %}{% endunless %}{% endfor %}
+</urlset>

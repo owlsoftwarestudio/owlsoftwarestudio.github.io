@@ -1,0 +1,5 @@
+# Search and AI crawlers are welcome. See also /llms.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://owlsoftware.studio/sitemap.xml

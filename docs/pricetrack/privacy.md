@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Privacy Policy for PriceTrack"
+description: "Privacy policy for PriceTrack - Grocery by Owl Software Studio."
 ---
 
 # Privacy Policy for PriceTrack
