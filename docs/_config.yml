@@ -5,9 +5,8 @@ markdown: kramdown
 permalink: pretty
 analytics:
   cloudflare_token: "4836bf98f85d4933a1b3040f1ad30737"
-# Set store_campaign.pt to the App Store Connect provider token to append ?pt=&ct=&mt=8 on store links.
 store_campaign:
-  pt: ""
+  pt: "128749537"
   mt: "8"
 defaults:
   - scope:
