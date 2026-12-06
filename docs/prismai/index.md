@@ -4,8 +4,8 @@ title: "Prismai"
 product: true
 ---
 <section class="product-hero prism">
-  <div class="product-art"><img src="{{ '/assets/app-icons/prismai.png' | relative_url }}" alt="Prismai app icon" width="512" height="512"></div>
-  <div class="product-intro"><div class="product-heading"><img class="app-icon" src="{{ '/assets/app-icons/prismai.png' | relative_url }}" alt="Prismai app icon" width="64" height="64"><p class="eyebrow">Prismai</p></div><h1>AI chat that stays on your iPhone.</h1><p>Chat with models that run on your iPhone, not in the cloud. Every chat model is free. There is no account and no subscription for chat.</p><a class="product-badge" href="https://apps.apple.com/us/app/prismai-ai/id6822997106" target="_blank" rel="noopener noreferrer"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" width="180" height="60"></a></div>
+  <div class="product-art"><img src="/assets/app-icons/prismai.png" alt="Prismai app icon" width="512" height="512"></div>
+  <div class="product-intro"><div class="product-heading"><img class="app-icon" src="/assets/app-icons/prismai.png" alt="Prismai app icon" width="64" height="64"><p class="eyebrow">Prismai</p></div><h1>AI chat that stays on your iPhone.</h1><p>Chat with models that run on your iPhone, not in the cloud. Every chat model is free. There is no account and no subscription for chat.</p><a class="product-badge" href="https://apps.apple.com/us/app/prismai-ai/id6822997106" target="_blank" rel="noopener noreferrer"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" width="180" height="60"></a></div>
 </section>
 <section class="product-features" aria-label="App features">
 <article><span class="eyebrow">01</span><h2>On-device models</h2><p>Download a chat model that fits your iPhone and talk offline. Optional Apple Intelligence on compatible iPhones when you pick Apple’s on-device model.</p></article>
