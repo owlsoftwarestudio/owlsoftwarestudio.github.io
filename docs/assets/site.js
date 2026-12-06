@@ -1,4 +1,20 @@
 (() => {
+  const pt = document.body.dataset.storePt;
+  const mt = document.body.dataset.storeMt || '8';
+  if (pt) {
+    document.querySelectorAll('a[data-store="appstore"][data-campaign]').forEach(link => {
+      const url = new URL(link.href);
+      if (!url.searchParams.has('pt')) {
+        url.searchParams.set('pt', pt);
+        url.searchParams.set('ct', link.dataset.campaign);
+        url.searchParams.set('mt', mt);
+        link.href = url.toString();
+      }
+    });
+  }
+})();
+
+(() => {
   const buttons = document.querySelectorAll('.theme-toggle');
   const system = matchMedia('(prefers-color-scheme: dark)');
   let manual = false;
@@ -89,6 +105,19 @@
     main.querySelectorAll('a[href]').forEach(link => {
       link.href = new URL(link.getAttribute('href'), base).href;
     });
+    const storePt = document.body.dataset.storePt;
+    const storeMt = document.body.dataset.storeMt || '8';
+    if (storePt) {
+      main.querySelectorAll('a[data-store="appstore"][data-campaign]').forEach(link => {
+        const url = new URL(link.href);
+        if (!url.searchParams.has('pt')) {
+          url.searchParams.set('pt', storePt);
+          url.searchParams.set('ct', link.dataset.campaign);
+          url.searchParams.set('mt', storeMt);
+          link.href = url.toString();
+        }
+      });
+    }
     document.getElementById('route-status').textContent = document.title;
     if (focus) {
       main.focus({ preventScroll: true });

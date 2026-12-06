@@ -83,7 +83,7 @@
 </head>
 {% assign standalone_document = false %}
 {% if page.path contains 'privacy.md' or page.path contains 'support.md' or page.path contains 'terms.md' %}{% assign standalone_document = true %}{% endif %}
-<body{% if standalone_document %} class="standalone-document"{% endif %}>
+<body{% if standalone_document %} class="standalone-document"{% endif %}{% if site.store_campaign.pt != "" %} data-store-pt="{{ site.store_campaign.pt | escape }}" data-store-mt="{{ site.store_campaign.mt | escape }}"{% endif %}>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <a class="brand" href="{{ '/' | relative_url }}" aria-label="Owl Software Studio home">
