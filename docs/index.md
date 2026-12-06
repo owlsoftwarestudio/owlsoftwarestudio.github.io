@@ -39,25 +39,26 @@ home: true
 
     <a class="store-link" aria-label="Download PassportSnap on the App Store" href="https://apps.apple.com/us/app/passportsnap-id-photo-maker/id6829245319" target="_blank" rel="noopener noreferrer"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" width="150" height="50"></a>
   </article>
+  <article class="app-card prism">
+    <span class="number">04 / ON-DEVICE AI</span>
+    <div class="app-heading"><img class="app-icon" src="{{ '/assets/app-icons/prismai.png' | relative_url }}" alt="Prismai app icon" width="64" height="64"><h2><a href="{{ '/prismai/' | relative_url }}">Prismai</a></h2></div>
+    <p>Chat with models that run on your iPhone, not in the cloud. Every chat model is free. There is no account and no subscription for chat. Optional Apple Intelligence on compatible iPhones, PDF and photo text extraction, on-device dictation, DuckDuckGo search, Shortcuts, Apple Watch, and a widget. Prismai Pro is a one-time purchase for hands-free voice and a local API.</p>
+
+    <a class="store-link" aria-label="Download Prismai AI on the App Store" href="https://apps.apple.com/us/app/prismai-ai/id6822997106" target="_blank" rel="noopener noreferrer"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" width="150" height="50"></a>
+  </article>
   <article class="app-card price">
-    <span class="number">04 / GROCERIES</span>
+    <span class="number">05 / GROCERIES</span>
     <div class="app-heading"><img class="app-icon" src="{{ '/assets/app-icons/pricetrack.png' | relative_url }}" alt="PriceTrack app icon" width="64" height="64"><h2><a href="{{ '/pricetrack/' | relative_url }}">PriceTrack - Grocery</a></h2></div>
     <p>Understand where your grocery budget goes and how prices change. Scan receipts or add purchases manually to keep a history of the items you buy. Compare prices across stores and over time, spot spending patterns, and make more informed shopping decisions. Optional household sync helps keep shared grocery purchases together.</p>
 
     <a class="testflight-link" href="https://testflight.apple.com/join/yBjZxhMp" target="_blank" rel="noopener noreferrer"><img src="{{ '/assets/testflight-badge.png' | relative_url }}" alt="Get the beta on TestFlight" width="180" height="60"></a>
   </article>
   <article class="app-card route">
-    <span class="number">05 / ON THE ROAD</span>
+    <span class="number">06 / ON THE ROAD</span>
     <div class="app-heading"><img class="app-icon" src="{{ '/assets/app-icons/ontheroute.png' | relative_url }}" alt="OnTheRouteWeather app icon" width="64" height="64"><h2><a href="{{ '/ontheroute/' | relative_url }}">OnTheRouteWeather</a></h2></div>
     <p>The weather at your destination is only part of the journey. OnTheRouteWeather helps you check forecasts along your route so you can prepare for changing conditions on the way. Plan a commute, road trip, or weekend getaway, save routes for later, and see relevant U.S. weather alerts along your journey. It’s free, with no account, subscription, or ads.</p>
 
     <a class="testflight-link" href="https://testflight.apple.com/join/ecPnyNSB" target="_blank" rel="noopener noreferrer"><img src="{{ '/assets/testflight-badge.png' | relative_url }}" alt="Get the beta on TestFlight" width="180" height="60"></a>
-  </article>
-  <article class="app-card prism">
-    <span class="number">06 / ON-DEVICE AI</span>
-    <div class="app-heading"><img class="app-icon" src="{{ '/assets/app-icons/prismai.png' | relative_url }}" alt="Prismai app icon" width="64" height="64"><h2><a href="{{ '/prismai/' | relative_url }}">Prismai</a></h2></div>
-    <p>Chat with AI models on your iPhone. Download models, attach files or photos, search the web, and keep chats on the device. No account required.</p>
-    <p class="app-status">Submitted to Apple. Waiting for review. There is no public App Store listing yet.</p>
   </article>
 </section>
 
