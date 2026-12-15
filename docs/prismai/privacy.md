@@ -69,7 +69,7 @@ The app may also ask Apple to show the system review prompt. That request goes t
 
 ## Optional tips (Ko-fi)
 
-Settings includes a "Buy me a coffee" link. If you tap it, an in-app browser opens [Ko-fi](https://ko-fi.com/dhrumilvora). Anything you do on that page, including payment, is between you and Ko-fi under [Ko-fi's Privacy Policy](https://ko-fi.com/privacy). Prismai does not see your payment details. Opening the link is optional.
+Settings includes a "Buy me a coffee" link. If you tap it, an in-app browser opens [Ko-fi](https://ko-fi.com/dhrumilvora). Anything you do on that page, including payment, is between you and Ko-fi under [Ko-fi's Privacy Policy](https://more.ko-fi.com/privacy). Prismai does not see your payment details. Opening the link is optional.
 
 ## Shortcuts and the local API
 
