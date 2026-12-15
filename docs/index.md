@@ -16,7 +16,7 @@ description: "Practical iOS apps from Owl Software Studio for dressing, photos, 
 <section class="app-grid" aria-label="Our apps">
   <article class="app-card wear">
     <span class="number">01 / EVERYDAY STYLE</span>
-    <div class="app-heading"><img class="app-icon" src="{{ '/assets/app-icons/whattowear.png' | relative_url }}" alt="WhatToWear? app icon" width="64" height="64"><h2><a href="{{ '/whattowear/' | relative_url }}">WhatToWear?</a></h2></div>
+    <div class="app-heading"><img class="app-icon" src="{{ '/assets/app-icons/whattowear.png' | relative_url }}" alt="WhatToWear? app icon" width="64" height="64"><h2><a href="https://whattowear-ios.vercel.app">WhatToWear?</a></h2></div>
     <p>Take the guesswork out of getting dressed. WhatToWear? turns the weather into practical outfit guidance for layers, shoes, and everyday essentials.</p>
     <ul class="app-features">
       <li><strong>Dress for how it feels.</strong> Get guidance based on feels-like temperature, rain, wind, and UV.</li>
@@ -28,7 +28,7 @@ description: "Practical iOS apps from Owl Software Studio for dressing, photos, 
   </article>
   <article class="app-card photo">
     <span class="number">02 / PHOTO LIBRARY</span>
-    <div class="app-heading"><img class="app-icon" src="{{ '/assets/app-icons/photocleaner.png' | relative_url }}" alt="PhotoCleaner app icon" width="64" height="64"><h2><a href="{{ '/photocleaner/' | relative_url }}">PhotoCleaner: Swipe & Sort</a></h2></div>
+    <div class="app-heading"><img class="app-icon" src="{{ '/assets/app-icons/photocleaner.png' | relative_url }}" alt="PhotoCleaner app icon" width="64" height="64"><h2><a href="https://photocleaner-ios.vercel.app">PhotoCleaner: Swipe & Sort</a></h2></div>
     <p>Give your photo library a little breathing room. PhotoCleaner: Swipe &amp; Sort helps you review your collection with simple swipes.</p>
     <ul class="app-features">
       <li><strong>One photo at a time.</strong> Tackle an overwhelming cleanup in small, manageable sessions.</li>
@@ -40,7 +40,7 @@ description: "Practical iOS apps from Owl Software Studio for dressing, photos, 
   </article>
   <article class="app-card">
     <span class="number">03 / TRAVEL DOCUMENTS</span>
-    <div class="app-heading"><img class="app-icon" src="{{ '/assets/app-icons/passportsnap.png' | relative_url }}" alt="PassportSnap app icon" width="64" height="64"><h2><a href="{{ '/passportsnap/' | relative_url }}">PassportSnap</a></h2></div>
+    <div class="app-heading"><img class="app-icon" src="{{ '/assets/app-icons/passportsnap.png' | relative_url }}" alt="PassportSnap app icon" width="64" height="64"><h2><a href="https://passportsnap-ios.vercel.app">PassportSnap</a></h2></div>
     <p>Make passport and visa photos at home. PassportSnap checks your photo against official rules and formats it for submission or print.</p>
     <ul class="app-features">
       <li><strong>Built for the rules.</strong> Sized for US, UK, Schengen, India, and other official documents.</li>
@@ -52,7 +52,7 @@ description: "Practical iOS apps from Owl Software Studio for dressing, photos, 
   </article>
   <article class="app-card prism">
     <span class="number">04 / ON-DEVICE AI</span>
-    <div class="app-heading"><img class="app-icon" src="{{ '/assets/app-icons/prismai.png' | relative_url }}" alt="Prismai app icon" width="64" height="64"><h2><a href="{{ '/prismai/' | relative_url }}">Prismai</a></h2></div>
+    <div class="app-heading"><img class="app-icon" src="{{ '/assets/app-icons/prismai.png' | relative_url }}" alt="Prismai app icon" width="64" height="64"><h2><a href="https://prismai-ios.vercel.app">Prismai</a></h2></div>
     <p>Chat with AI models that run on your iPhone, not in the cloud. Every chat model is free, with no account and no subscription.</p>
     <ul class="app-features">
       <li><strong>Private on-device chat.</strong> Download local models or use optional Apple Intelligence on compatible iPhones.</li>
@@ -76,7 +76,7 @@ description: "Practical iOS apps from Owl Software Studio for dressing, photos, 
   </article>
   <article class="app-card route">
     <span class="number">06 / ON THE ROAD</span>
-    <div class="app-heading"><img class="app-icon" src="{{ '/assets/app-icons/ontheroute.png' | relative_url }}" alt="OnTheRouteWeather app icon" width="64" height="64"><h2><a href="{{ '/ontheroute/' | relative_url }}">OnTheRouteWeather</a></h2></div>
+    <div class="app-heading"><img class="app-icon" src="{{ '/assets/app-icons/ontheroute.png' | relative_url }}" alt="OnTheRouteWeather app icon" width="64" height="64"><h2><a href="https://ontheroute-ios.vercel.app">OnTheRouteWeather</a></h2></div>
     <p>The weather at your destination is only part of the journey. OnTheRouteWeather checks forecasts along your route so you arrive prepared.</p>
     <ul class="app-features">
       <li><strong>Follow your forecast.</strong> Check changing conditions along the way for commutes, road trips, or getaways.</li>
