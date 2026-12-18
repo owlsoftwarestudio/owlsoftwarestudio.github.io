@@ -44,8 +44,8 @@ When you tap Share, the iOS share sheet opens. A photo or video leaves the app o
 
 PhotoCleaner: Swipe & Sort offers subscriptions, processed by Apple's in-app purchase system and managed with **RevenueCat**, a subscription management service. When you start, restore or renew a subscription (or make an in-app purchase):
 
-- RevenueCat receives your **purchase history** for the app (for example, the product purchased and its status) and an anonymous **app user ID** that the app generates on your device.
-- This lets the app recognize your subscription on this device and after you reinstall the app, and lets us check your purchase status when you contact support.
+- RevenueCat receives your **purchase history** for the app (for example, the product purchased and its status) and assigns an anonymous **app user ID** that RevenueCat generates. This ID is random, contains no personal information, and is not linked to your name, email or Apple account.
+- The app user ID is per installation: if you delete and reinstall the app, a new anonymous ID is created. Your subscription is recognized again through Apple's App Store receipt when you tap **Restore Purchases**, not through the old ID.
 - RevenueCat's handling of that data is described in RevenueCat's own privacy policy. We do not send RevenueCat your photos, your name, your email address or any payment details; payments are handled entirely by Apple.
 - You can manage or cancel your subscription in your Apple ID settings.
 
@@ -57,14 +57,15 @@ PhotoCleaner: Swipe & Sort does not include third-party analytics, advertising, 
 
 ## Data storage and retention
 
-- App data is stored only on your device. Uninstalling the app deletes all of it.
+- App data such as your selection, settings and statistics is stored only on your device; uninstalling the app deletes all of it.
+- Your purchase history and the anonymous RevenueCat app user ID are stored by RevenueCat, as described in **Subscriptions and purchases**.
 - Photos you delete with PhotoCleaner: Swipe & Sort go to the **Recently Deleted** album in the Photos app, where iOS keeps them for up to 30 days before they are permanently removed.
 - We do not require account creation to use the app.
 - We do not sell personal information.
 
 ## Children's privacy
 
-PhotoCleaner: Swipe & Sort is not directed to children under 13, and we do not knowingly collect personal information from children under 13. The app does not collect personal information from anyone.
+PhotoCleaner: Swipe & Sort is not directed to children under 13, and we do not knowingly collect personal information from children under 13. The app does not collect personal information such as your name, email address or photos.
 
 ## Your choices
 
@@ -81,6 +82,8 @@ We may update this Privacy Policy from time to time. Material updates will be re
 For privacy questions, contact us at:
 
 [support@owlsoftware.studio](mailto:support@owlsoftware.studio)
+
+Because we have no account or email linked to purchases, we cannot look up a purchase from an email address. For subscription problems, include your App Store receipt or try **Restore Purchases** in the app first.
 
 For general app help (bugs, feedback, feature requests), see [Support](./support).
 
