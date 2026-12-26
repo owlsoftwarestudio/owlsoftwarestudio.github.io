@@ -41,7 +41,7 @@ description: "Practical iOS apps from Owl Software Studio for dressing, photos, 
   <article class="app-card">
     <span class="number">03 / TRAVEL DOCUMENTS</span>
     <div class="app-heading"><img class="app-icon" src="{{ '/assets/app-icons/passportsnap.png' | relative_url }}" alt="PassportSnap app icon" width="64" height="64"><h2><a href="https://passportsnap-ios.vercel.app">PassportSnap</a></h2></div>
-    <p>Make passport and visa photos at home. PassportSnap checks your photo against official rules and formats it for submission or print.</p>
+    <p>Make passport, visa, and India FTI-TTP (Fast Track Immigration) photos at home. India FTI-TTP is coming in v1.3. PassportSnap checks your photo against official rules and formats it for submission or print.</p>
     <ul class="app-features">
       <li><strong>Built for the rules.</strong> Sized for US, UK, Schengen, India, and other official documents.</li>
       <li><strong>Checked on your iPhone.</strong> Face detection and background clean-up run on device with no uploads.</li>
